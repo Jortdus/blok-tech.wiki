@@ -1,1 +1,1 @@
-![Codeplan ](https://imgur.com/a/cE7l7zy)
+![Codeplan](https://imgur.com/a/cE7l7zy)
