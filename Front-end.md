@@ -7,4 +7,14 @@ Progressive Enhancement is the principle of starting with a rock-solid foundatio
 # Week 2: Code plan
 
 The design of my feature is all about getting someone's steamID and requesting specific data from the steamAPI. This is all needed to match people based on the games they play.  
-![Codeplan](https://user-images.githubusercontent.com/26056259/108273985-9b43f800-7174-11eb-916c-03699e2ab648.png)
+![Codeplan](https://user-images.githubusercontent.com/26056259/109855678-dfe19000-7c58-11eb-8d32-03ebe32ac891.png)
+
+## HTML
+HTML is the blueprint of a website, in this case the HTML will structure <form>, <input> and text elements. 
+On the second page, the user sees the results of them entering their steamID or logging in via steam. 
+
+Within the HTML code, I will use templating with EJS to fetch profile information from the steamAPI.
+
+## CSS 
+
+ 
