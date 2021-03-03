@@ -16,5 +16,8 @@ On the second page, the user sees the results of them entering their steamID or 
 Within the HTML code, I will use templating with EJS to fetch profile information from the steamAPI.
 
 ## CSS 
+The application has to be both functional on mobile and desktop, modern techniques focus on a mobile-first mindset where we build an application and code it in a specific way so that it's just as functional and good looking on desktop. CSS will do most of the centering of elements and make the forms and inputs look a lot better with custom borders/paddings/margins. 
 
+## JS
+Most of the Javascript will be back-end, however on the profile page I will use Javascript templating to display a user's profile information. 
  
