@@ -23,7 +23,6 @@ Most of the Javascript will be back-end, however on the profile page I will use 
 # Week 3 Scope & Context
 The Javascript scope and context is all about concepts surrounds nesting variables and how they react within or outside the scopes. 
 ### Example
-![Code example](https://user-images.githubusercontent.com/26056259/109966610-c4c25f00-7cf0-11eb-8a1f-79ab39bdec88.png)
 
 ```var apple = 1;
 
