@@ -34,6 +34,7 @@ function example() {
 
 console.log(apple);
 example();
+```
 
 
 
