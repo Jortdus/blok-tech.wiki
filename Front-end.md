@@ -35,6 +35,6 @@ console.log(apple);
 example();
 ```
 
-
+In this example you see a global scope variable called "apple" with the value of 1, if you console.log this at the bottom of your code it will log "1". However if you have a function where you define apple as "2", calling that function will return "2". But because the redefining of "apple" is in a function, outside of the global scope, calling upon the "apple" variable will still return "1".
 
 
