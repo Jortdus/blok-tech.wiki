@@ -43,7 +43,7 @@ Context or This is a function within Javascript referring to the object which it
 function foo() {
   return this;
 }
-``
+```
 
 ```foo();```
 
