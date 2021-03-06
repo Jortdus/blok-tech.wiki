@@ -70,3 +70,5 @@ Hoisting is Javascripts default behavior of moving all declarations to the top o
 This means you can declare values before or after a function and it will not impact the script because of hoisting. 
 
 This is the case with ```var``` but let for example will be moved up to the top of the script but not initialized and ```const``` will return a syntax error and not run the script at all. 
+
+JavaScript Hoisting. (n.d.). W3schools. Retrieved March 6, 2021, from [w3schools](https://www.w3schools.com/js/js_hoisting.asp)
