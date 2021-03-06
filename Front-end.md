@@ -62,4 +62,7 @@ foo();
 
 However if you use 'user strict';, this will return as undefined because this won't default to the global object automatically. 
 
+[Source used ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
+
+# Week 3 Hoisting and Closures
 
