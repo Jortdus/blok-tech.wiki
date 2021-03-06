@@ -45,7 +45,8 @@ function foo() {
 }
 
 
-foo();```
+foo();
+```
 
 This will return the global object which in this case is window.
 
@@ -56,7 +57,8 @@ function foo() {
 }
 
 
-foo();```
+foo();
+```
 
 However if you use 'user strict';, this will return as undefined because this won't default to the global object automatically. 
 
