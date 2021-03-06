@@ -43,8 +43,21 @@ Context or This is a function within Javascript referring to the object which it
 function foo() {
   return this;
 }
-```
 
-```foo();```
+
+foo();```
+
+This will return the global object which in this case is window.
+
+```
+function foo() {
+  'use strict';
+  return this;
+}
+
+
+foo();```
+
+However if you use 'user strict';, this will return as undefined because this won't default to the global object automatically. 
 
 
