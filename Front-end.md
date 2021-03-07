@@ -77,7 +77,7 @@ JavaScript Hoisting. (n.d.). W3schools. Retrieved March 6, 2021, from [w3schools
 ### Closures
 A Closure is a function that has access to outer function's variables, the function looks for a given variable inside its own function and if the function doesn't find the variable, it will move outside its own scope to find the variable used in the function itself. 
 
-``js
+```js
 var foo = 3
 
 function countUp() {
@@ -85,7 +85,7 @@ function countUp() {
   return foo + bar;
 }
 
-console.log(countUp())``
+console.log(countUp())```
 
 This will return 5 even though variable foo is not even scoped inside the function. This is what we call a closure or in other words, a closure gives you access to an outer function’s scope from an inner function. 
 
