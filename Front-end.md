@@ -24,7 +24,8 @@ Most of the Javascript will be back-end, however on the profile page I will use 
 The Javascript scope and context is all about the concept surrounding nesting variables and how they react within or outside the scopes. 
 ### Example
 
-```var apple = 1;
+```js
+var apple = 1;
 
 function example() {
     var apple = 2; 
@@ -39,7 +40,7 @@ In this example you see a global scope variable called "apple" with the value of
 
 Context or This is a function within Javascript referring to the object which it is scoped in, if it's in a global context, This refers to the global object and this changes depending on the context of the scope wherein This is used. 
 
-```
+```js
 function foo() {
   return this;
 }
@@ -50,7 +51,7 @@ foo();
 
 This will return the global object which in this case is window.
 
-```
+```js
 function foo() {
   'use strict';
   return this;
