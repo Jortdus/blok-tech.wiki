@@ -85,8 +85,7 @@ function countUp() {
   return foo + bar;
 }
 
-console.log(countUp())
-``
+console.log(countUp())``
 
 This will return 5 even though variable foo is not even scoped inside the function. This is what we call a closure or in other words, a closure gives you access to an outer function’s scope from an inner function. 
 
