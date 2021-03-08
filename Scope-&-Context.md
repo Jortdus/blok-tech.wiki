@@ -1,4 +1,3 @@
-# Week 3 Scope & Context
 The Javascript scope and context is all about the concept surrounding nesting variables and how they react within or outside the scopes. 
 ### Example
 
