@@ -1,5 +1,3 @@
-## Concept
-
 * When I'm lonely, I want to meet people to play sports with so I won't be bored.
 * When I'm lonely, I want to meet people to play videogames with so I won't be bored.
 * When I'm looking to play videogames with a group of people, I want to match up with multiple people to organize a LAN party so I have people to play with.
