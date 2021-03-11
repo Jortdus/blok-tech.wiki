@@ -5,3 +5,6 @@
 * When I'm logging into the matching app, I want to be able to link my steam account to the app.
 
 ## I'm going to use the "When I'm logging into the matching app, I want to be able to link my steam account to the app." Jobstory.
+
+The concept of my feature is fetching information from an API and merging the data into a database and linking this to a user. 
+Future features will take this data and compare it to other users to ideally create matches between users.
