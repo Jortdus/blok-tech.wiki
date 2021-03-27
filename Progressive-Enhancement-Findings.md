@@ -9,6 +9,8 @@ Progressive Enhancement is the principle of starting with a rock-solid foundatio
 
 Like mentioned before, a rock-solid foundation of your project makes adding more complex code and functionalities a lot easier. The project is not cluttered with unnecessary code and stays stable. Using modulair code improves this. Clean and readable code gives you a better score SEO wise. 
 
+## Sources used
+
 [Progressive Enhancement (smashingmagazine)](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 
 [Progressive Enhancement (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
