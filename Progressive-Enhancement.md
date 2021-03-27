@@ -2,6 +2,7 @@ Progressive Enhancement is the principle of starting with a rock-solid foundatio
 
 ![image](https://user-images.githubusercontent.com/26056259/112705796-9d4e5480-8ea0-11eb-80ef-7fde7cf0ef6d.png)
 
+_Your foundation is just the cake, you want to add features which with a cake would be frosting on top. You want to make sure the frosting is all nice and after applying the layer of frosting, you add candles to complete the cake._
 
 ## Why should you use Progressive Enhancement
 
