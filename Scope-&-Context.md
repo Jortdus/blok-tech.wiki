@@ -17,7 +17,7 @@ In this example you see a global scope variable called "apple" with the value of
 
 ## Context
 
-Context or This is a function within Javascript referring to the object which it is scoped in, if it's in a global context, This refers to the global object and this changes depending on the context of the scope wherein This is used. 
+Context or "This" is a function within Javascript referring to the object which it is scoped in, if it's in a global context, This refers to the global object and this changes depending on the context of the scope wherein This is used. 
 
 ```js
 function foo() {
