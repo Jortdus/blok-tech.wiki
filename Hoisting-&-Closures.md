@@ -8,8 +8,17 @@ This is the case with ```var``` but let for example will be moved up to the top 
 console.log(foo)
 var foo = "bar" 
 ``` 
+
 Even though we call upon var foo before its declaration in a top to bottom order, Javascript will move the declaration to the top of the file. 
 In this case the console.log would return undefined, "foo" exists but the value has not been initialized yet. 
+
+```javascript
+console.log(foo)
+let foo = "bar" 
+``` 
+
+However when you decide to use a let, it works a little different. a let declaration will **not** be moved to the top of a file.
+The console.log would return a ReferenceError.
 
 JavaScript Hoisting. (n.d.). W3schools. Retrieved March 6, 2021, from [w3schools](https://www.w3schools.com/js/js_hoisting.asp)
 ### Closures
