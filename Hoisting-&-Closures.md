@@ -4,6 +4,13 @@ This means you can declare values before or after a function and it will not imp
 
 This is the case with ```var``` but let for example will be moved up to the top of the script but not initialized and ```const``` will return a syntax error and not run the script at all. 
 
+```javascript
+console.log(foo)
+var foo = "bar" 
+``` 
+Even though we call upon var foo before its declaration in a top to bottom order, Javascript will move the declaration to the top of the file. 
+In this case the console.log would return undefined, "foo" exists but the value has not been initialized yet. 
+
 JavaScript Hoisting. (n.d.). W3schools. Retrieved March 6, 2021, from [w3schools](https://www.w3schools.com/js/js_hoisting.asp)
 ### Closures
 A Closure is a function that has access to outer function's variables, the function looks for a given variable inside its own function and if the function doesn't find the variable, it will move outside its own scope to find the variable used in the function itself. 
