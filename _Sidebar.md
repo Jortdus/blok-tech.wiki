@@ -7,7 +7,7 @@
 * [Templating research](https://github.com/Jortdus/blok-tech/wiki/Templating-research)
 * [Database structure](https://github.com/Jortdus/blok-tech/wiki/Database-structure)
 ## Front-end
-* [Progressive Enhancement](https://github.com/Jortdus/blok-tech/wiki/Progressive-Enhancement-Findings)
+* [Progressive Enhancement](https://github.com/Jortdus/blok-tech/wiki/Progressive-Enhancement)
 * [Code Plan](https://github.com/Jortdus/blok-tech/wiki/Code-plan)
 * [Scope & Context](https://github.com/Jortdus/blok-tech/wiki/Scope-&-Context)
 * [Hoisting & Closures](https://github.com/Jortdus/blok-tech/wiki/Hoisting-&-Closures)
