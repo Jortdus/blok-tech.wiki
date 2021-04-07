@@ -7,6 +7,6 @@ The desktop app makes everything very visible and easy to use. It's very easy to
 
 Commit messages should be short but powerful, it has to contain the most important information from a commit. 
 
-## When to commit
+### When to commit
 
 Comitting is something any developer should do often and so did I, while working on the project I committed almost every time I left my computer do something else or finished a major part of the application. 
