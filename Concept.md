@@ -14,6 +14,11 @@ The target audience will consist of gamers who are looking for people to play vi
 
 "When I'm logging into the matching app, I want to be able to link my steam account to the app."
 
+## Requirement list
+* API connection
+* Database with user accounts
+* Sign up pattern
+
 ## Concept of feature
 
 The concept of my feature is fetching information from an API and merging the data into a database and linking this to a user. 
