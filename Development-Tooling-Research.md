@@ -9,6 +9,13 @@
 ## Personal choice in code editor
 Ever since I started coding, I was using Atom. A simple code editor with not too many features. 
 I quickly switched to Visual Studio Code after finding the interface and the easy to use extension system, was superior over atoms "package" system. 
+
+***
+
 ![image](https://user-images.githubusercontent.com/26056259/113927549-ed58df80-97ed-11eb-99a8-7e320e45a502.png)
+
 I use the Dark+ Color theme, it's a dark theme so very calming on your eyes and makes reading  very easy
+
+***
+
 ![image](https://user-images.githubusercontent.com/26056259/113927610-ffd31900-97ed-11eb-91d7-76082122a8c0.png)
