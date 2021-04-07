@@ -18,3 +18,6 @@ The target audience will consist of gamers who are looking for people to play vi
 
 The concept of my feature is fetching information from an API and merging the data into a database and linking this to a user. 
 Future features will take this data and compare it to other users to ideally create matches between users.
+
+## Wireframe
+![image](https://user-images.githubusercontent.com/26056259/113891719-a22ad680-97c5-11eb-9886-ed1b92430554.png)
