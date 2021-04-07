@@ -26,3 +26,6 @@ Future features will take this data and compare it to other users to ideally cre
 
 ## Wireframe
 ![image](https://user-images.githubusercontent.com/26056259/113891719-a22ad680-97c5-11eb-9886-ed1b92430554.png)
+
+## Design
+![image](https://user-images.githubusercontent.com/26056259/113893526-685acf80-97c7-11eb-89fd-7ae27b7d908f.png)
