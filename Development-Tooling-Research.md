@@ -23,10 +23,12 @@ I use the Dark+ Color theme, it's a dark theme so very calming on your eyes and 
 
 ![image](https://user-images.githubusercontent.com/26056259/113927610-ffd31900-97ed-11eb-91d7-76082122a8c0.png)
 
-## CMD / Terminal
+## CMD
 
-Because coding on my Windows desktop pc a is a bit more comfortable, i had to make some adjustments when using the terminal. 
-To use NPM effectively and work in a Unix based terminal, i had to make use of the Linux subsystem 
+Because coding on my Windows desktop pc a is a bit more comfortable, I had to make some adjustments when using the CMD. 
+To use NPM effectively and work in a Unix based terminal, I had to make use of the Linux subsystem.
+
+The only visual change I made to the CMD is changing the font to  _Consolas_.
 
 ### Linux subsystem
 "Windows Subsystem for Linux is a compatibility layer for running Linux binary executables natively on Windows 10"
