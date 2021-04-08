@@ -49,3 +49,8 @@ As you can see the code is spread out more and functions and declarations are ea
 
 ## Other formatters
 Besides Beautify that I like to use, people will often use [Prettier](https://prettier.io/) as well. Beautify and Prettier are honestly mostly the same in functionality.
+
+## Sources
+[Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+
+[Prettier](https://prettier.io/)
