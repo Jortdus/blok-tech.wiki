@@ -33,3 +33,12 @@ The only visual change I made to the CMD is changing the font to  _Consolas_.
 ### Linux subsystem
 "Windows Subsystem for Linux is a compatibility layer for running Linux binary executables natively on Windows 10"
 [Microsoft Linux subsystem](https://docs.microsoft.com/en-us/windows/wsl/about)
+
+### Sources
+[Visual Studio Code](https://code.visualstudio.com/)
+
+[Atom](https://atom.io/)
+
+[Brackets](http://brackets.io/)
+
+[Microsoft Linux subsystem](https://docs.microsoft.com/en-us/windows/wsl/about)
