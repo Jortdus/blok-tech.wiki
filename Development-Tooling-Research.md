@@ -31,7 +31,7 @@ Even though I have only ever used ESLint I decided to take a look at JSHint. A l
 ## Formatters / Beautify
 A consistent visualization of your code is important, making sure your code is readable and logical requires a form of standardization of spacings and enters of your code. This applies to basically all scripting and programming languages.  
 
-``Javascript
+``javascript
 login.get('/login', (req, res) => {
     const {error} = req.query
     if (error && error === 'No match') { res.render('layouts/login', {message: 'User not found'}) 
