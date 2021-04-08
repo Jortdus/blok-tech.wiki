@@ -3,6 +3,11 @@
 I make use of the Github desktop application, in my opinion superior to the CLI variant. 
 The desktop app makes everything very visible and easy to use. It's very easy to check the history of commits on the branch you select and switching branches is as easy as pressing a button. 
 
+***
+
+![image](https://user-images.githubusercontent.com/26056259/114044389-7cfe9c80-9887-11eb-93d7-e65f60bee175.png)
+
+
 ### Commit messages
 
 Commit messages should be short but powerful, it has to contain the most important information from a commit. 
