@@ -15,3 +15,6 @@ Commit messages should be short but powerful, it has to contain the most importa
 ### When to commit
 
 Comitting is something any developer should do often and so did I, while working on the project I committed almost every time I left my computer do something else or finished a major part of the application. 
+
+### Sources
+[Github Desktop](https://desktop.github.com/)
