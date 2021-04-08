@@ -11,3 +11,8 @@ Heroku has an amazing integration with Github which made deploying my applicatio
 Only issue I ran into was knowing how to get the application running when deployed, after reading documentation I quickly found out you had to use a _Procfile_ to set the correct file for heroku to run. After that the application was automatically updated when the main branch of my repository on Github was updated with new code. 
 
 Setting up the Environment variables was very easy and user-friendly. 
+
+## Sources
+[Heroku](https://www.heroku.com/)
+
+[Heroku documentation](https://devcenter.heroku.com/categories/reference) 
