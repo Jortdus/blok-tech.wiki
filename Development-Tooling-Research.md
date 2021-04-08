@@ -31,6 +31,8 @@ Even though I have only ever used ESLint I decided to take a look at JSHint. A l
 ## Formatters / Beautify
 A consistent visualization of your code is important, making sure your code is readable and logical requires a form of standardization of spacings and enters of your code. This applies to basically all scripting and programming languages.  
 
+### Some code before formatting with Beautify
+
 ```javascript
 login.get('/login', (req, res) => {
     const {error} = req.query
@@ -38,3 +40,24 @@ login.get('/login', (req, res) => {
     return}
     res.render('layouts/login', {message: ''})})
 ```
+
+### After formatting with Beautify
+
+```javascript
+login.get('/login', (req, res) => {
+    const {
+        error
+    } = req.query
+    if (error && error === 'No match') {
+        res.render('layouts/login', {
+            message: 'User not found'
+        })
+        return
+    }
+    res.render('layouts/login', {
+        message: ''
+    })
+})
+```
+ 
+As you can see the code is spread out more and functions and declarations are easier to distinguish from eachother.
