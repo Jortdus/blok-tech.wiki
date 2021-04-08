@@ -29,3 +29,8 @@ Future features will take this data and compare it to other users to ideally cre
 
 ## Design
 ![image](https://user-images.githubusercontent.com/26056259/113893526-685acf80-97c7-11eb-89fd-7ae27b7d908f.png)
+
+## Sources
+[SteamAPI](https://www.npmjs.com/package/steamapi#steamapigetuserbadgesid-%E2%87%92-codepromiseltplayerbadgesgtcode)
+[MongoDB](https://account.mongodb.com/account/login)
+
