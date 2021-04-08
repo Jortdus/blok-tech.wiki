@@ -1,4 +1,7 @@
 ## Heroku 
+
+"Heroku is a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud."
+
 I made use of [heroku](https://www.heroku.com/) to deploy my application.
 
 Heroku has an amazing integration with Github which made deploying my application extremely easy.
