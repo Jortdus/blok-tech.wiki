@@ -60,4 +60,7 @@ login.get('/login', (req, res) => {
 })
 ```
  
-As you can see the code is spread out more and functions and declarations are easier to distinguish from eachother.
+As you can see the code is spread out more and functions and declarations are easier to distinguish from each other.
+
+## Other formatters
+Besides Beautify that I like to use, people will often use [Prettier](https://prettier.io/) as well. Beautify and Prettier are honestly mostly the same in functionality.
