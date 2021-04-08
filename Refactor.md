@@ -1,3 +1,10 @@
+## Code standards
+While coding I hold my self to a few standards I want to follow while writing code
+
+* Use camelCase while creating variables or function names.
+* Use one tab or with a size of 4 spaces to indent code
+* Correct indentation that's the same in every scripting/coding language used. 
+
 ## Linter
 
 Linters are all about making coding easier for you, they make sure you don't make small errors in your code and make sure to attend you to any mistakes or bugs in your code. 
