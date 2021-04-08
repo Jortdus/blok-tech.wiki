@@ -19,3 +19,11 @@ I use the Dark+ Color theme, it's a dark theme so very calming on your eyes and 
 ***
 
 ![image](https://user-images.githubusercontent.com/26056259/113927610-ffd31900-97ed-11eb-91d7-76082122a8c0.png)
+
+## Linter
+
+Linters are all about making coding easier for you, they make sure you don't make small errors in your code and make sure to attend you to any mistakes or bugs in your code. 
+
+While in programming Javascript I like to use ESLint. ESLint is an Visual Studio Code extension with close to 14 million downloads.
+
+Even though I have only ever used ESLint I decided to take a look at JSHint. A linter very similar to ESLint. Even though JSHint only has around 1.8 million downloads, it's very similar to ESLint. The only problem you will have while using ESHint is that it does not support React code at this moment and ESLint does. In my opinion ESLint is the superior linter in the Javascript world. 
