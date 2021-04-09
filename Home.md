@@ -3,6 +3,7 @@
 * [Git strategy](https://github.com/Jortdus/blok-tech/wiki/Git-strategy)
 * [Development Tooling Research](https://github.com/Jortdus/blok-tech/wiki/Development-Tooling-Research)
 * [Refactor](https://github.com/Jortdus/blok-tech/wiki/Refactor)
+* [Deployment](https://github.com/Jortdus/blok-tech/wiki/deployment)
 ## Back-end
 * [Templating research](https://github.com/Jortdus/blok-tech/wiki/Templating-research)
 * [Database structure](https://github.com/Jortdus/blok-tech/wiki/Database-structure)
